@@ -1,0 +1,23 @@
+[
+    {"query": "I forgot my password, how can I reset it?", "intent": "password_reset"},
+    {"query": "Reset my account password", "intent": "password_reset"},
+    {"query": "Change my password", "intent": "password_reset"},
+    {"query": "What's the status of my order?", "intent": "order_status"},
+    {"query": "Check order status", "intent": "order_status"},
+    {"query": "Where is my package?", "intent": "order_status"},
+    {"query": "I need information about my account", "intent": "account_info"},
+    {"query": "Show my account details", "intent": "account_info"},
+    {"query": "What is my account balance?", "intent": "account_info"},
+    {"query": "How do I contact support?", "intent": "support"},
+    {"query": "I need help", "intent": "support"},
+    {"query": "Talk to a representative", "intent": "support"},
+    {"query": "Cancel my order", "intent": "cancel_order"},
+    {"query": "I want to cancel my purchase", "intent": "cancel_order"},
+    {"query": "Stop my order", "intent": "cancel_order"},
+    {"query": "Return my item", "intent": "return_item"},
+    {"query": "I want to return this product", "intent": "return_item"},
+    {"query": "Exchange my order", "intent": "return_item"},
+    {"query": "Track my shipment", "intent": "track_shipment"},
+    {"query": "Where is my delivery?", "intent": "track_shipment"},
+    {"query": "Shipping status", "intent": "track_shipment"}
+]
